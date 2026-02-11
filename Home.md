@@ -1,7 +1,7 @@
 Diagrama
 <img width="760" height="736" alt="image" src="https://github.com/user-attachments/assets/e1a457b6-31a6-41ca-b1a3-fb2bf1051612" />
 
-Flujo detallado:
+# **Flujo detallado:**
 
 **Paso 1: Vista recibe la solicitud HTTP**
 La CrearCitaView recibe una petición POST del usuario con los datos de la cita.
@@ -50,13 +50,13 @@ El NotificationFactory implementa el patrón Factory Method para crear el notifi
 
 | Patrón | Clase | Propósito |
 |--------|-------|-----------|
-| **Builder** | `CitaBuilder` | Construir objetos Cita complejos paso a paso |
-| **Factory Method** | `NotificationFactory` | Crear diferentes tipos de notificadores |
-| **Strategy** | `Notificador` (interfaz) | Diferentes estrategias de notificación |
+| Builder | `CitaBuilder` | Construir objetos Cita complejos paso a paso |
+| Factory Method | `NotificationFactory` | Crear diferentes tipos de notificadores |
+| Strategy | `Notificador` (interfaz) | Diferentes estrategias de notificación |
 
 ## Conclusión
 
-La implementación del **Patrón Builder** en nuestro sistema permite construir objetos Cita de manera controlada, validada y flexible. La integración con el **Factory Method** para notificaciones demuestra cómo múltiples patrones pueden trabajar juntos para crear una arquitectura robusta, mantenible y extensible.
+La implementación del Patrón Builder en nuestro sistema permite construir objetos Cita de manera controlada, validada y flexible. La integración con el Factory Method para notificaciones demuestra cómo múltiples patrones pueden trabajar juntos para crear una arquitectura robusta, mantenible y extensible.
 
 Esta arquitectura facilita:
 - Agregar nuevos campos a las citas
