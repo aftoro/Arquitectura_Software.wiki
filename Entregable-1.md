@@ -54,7 +54,7 @@ Se utiliza para páginas HTML (por ejemplo páginas de registro/login/crear).
 
 ## 2) Diagrama de secuencia de la funcionalidad más compleja implementada (Crear Cita)
 
-<img width="4700" height="1000" alt="image" src="https://github.com/user-attachments/assets/c551c2a5-1396-4928-b0c2-0a060bb2052a" />
+<img width="6500" height="750" alt="image" src="https://github.com/user-attachments/assets/c551c2a5-1396-4928-b0c2-0a060bb2052a" />
 
 
 La funcionalidad con mayor orquestación es Crear Cita (`POST /api/citas/crear/`) porque integra:
