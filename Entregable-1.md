@@ -1,9 +1,4 @@
-# Wiki Técnica — Arquitectura_Software (Barbería / Citas)
-
-Repositorio: `aftoro/Arquitectura_Software`  
-Fecha: 2026-03-11
-
----
+# Wiki Técnica 
 
 ## 1) Justificación de la estructura de carpetas elegida
 
