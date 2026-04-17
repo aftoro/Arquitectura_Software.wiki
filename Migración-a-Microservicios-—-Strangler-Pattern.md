@@ -5,10 +5,10 @@
 
 Módulo | Frecuencia de Cambio | Consumo de Recursos | Acoplamiento con BD | Decisión
 -- | -- | -- | -- | --
-Autenticación (registro/login) | Baja | Bajo | Alto | ✅ Mantener en Django
-Gestión de Citas | Media | Medio | Muy Alto | ✅ Mantener en Django
-Catálogo (barberos/servicios) | Baja | Bajo | Alto | ✅ Mantener en Django
-Cotización de Citas | Alta | Bajo | Ninguno | 🔴 Estrangular → Flask
+Autenticación (registro/login) | Baja | Bajo | Alto |  Mantener en Django
+Gestión de Citas | Media | Medio | Muy Alto |  Mantener en Django
+Catálogo (barberos/servicios) | Baja | Bajo | Alto | Mantener en Django
+Cotización de Citas | Alta | Bajo | Ninguno |  Estrangular → Flask
 
 
 <p><strong>¿Por qué Cotización?</strong> Es lógica pura (multiplica precio por tipo de servicio), no consulta la base de datos, y es la que más puede cambiar con el tiempo (descuentos, tarifas, membresías). Si falla, no afecta el resto del sistema.</p>
