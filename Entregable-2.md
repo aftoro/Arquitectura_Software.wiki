@@ -241,3 +241,42 @@ Esto permite que el sistema sea:
 
 ### Diagrama de dominio
 <img width="1296" height="1184" alt="Dominio Final" src="https://github.com/user-attachments/assets/5eeedfa6-c63a-4359-b3f5-099472d540de" />
+
+
+# Preparación para API Gateway (Visión de Escalabilidad)
+
+El sistema fue diseñado pensando en una futura arquitectura distribuida basada en microservicios.
+
+Actualmente, Nginx funciona como API Gateway y actúa como punto único de entrada para las peticiones del cliente.
+
+```plaintext
+Cliente
+   ↓
+Nginx
+   ↓
+├── Django
+└── Flask
+```
+
+## ¿Qué permite esta arquitectura?
+
+- Separar responsabilidades entre servicios
+- Escalar Django y Flask de manera independiente
+- Centralizar rutas y tráfico mediante Nginx
+- Facilitar futuras migraciones a microservicios
+- Reducir acoplamiento entre componentes
+
+## Componentes que preparan esta escalabilidad
+
+- `nginx/` -> API Gateway y reverse proxy
+- `flask_service/` -> microservicio desacoplado
+- `docker-compose.yml` -> orquestación de servicios
+- `aliados/` -> integraciones externas desacopladas
+
+## Beneficios
+
+- Escalabilidad horizontal
+- Arquitectura modular
+- Mayor mantenibilidad
+- Evolución progresiva usando Strangler Pattern
+- Preparación para entornos distribuidos
